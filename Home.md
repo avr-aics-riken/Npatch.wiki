@@ -1,7 +1,7 @@
 # Welcome to the Npatch wiki!
 
 
-# NpatchLibの動作
+## NpatchLibの動作
 
 * Npatchライブラリはstatic変数等、スレッド並列を阻害するものはないのでスレッド並列での動作も可能。
 * 上位の関数がOpenMP等でスレッド並列化することを前提としており、Npatchライブラリ自体には並列化すべきループはない。
